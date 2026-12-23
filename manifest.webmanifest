@@ -1,0 +1,26 @@
+{
+ "name": "A/L රසායන විද්‍යාව MCQ",
+ "short_name": "A/L රසායන",
+ "description": "A/L රසායන විද්‍යාව පසුගිය ප්‍රශ්න පත්‍ර MCQ",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "lang": "si",
+ "background_color": "#2541b2",
+ "theme_color": "#2541b2",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
